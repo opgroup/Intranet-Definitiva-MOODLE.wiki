@@ -1,1 +1,1 @@
-Es el dia 14 S2 Y los miembros del grupo OPG subimos la version 2.1 de intranet definitiva
+Es el dia 6 S2 Y los miembros del grupo OPG subimos la version 2.1 de intranet definitiva
